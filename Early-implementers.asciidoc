@@ -1,0 +1,4 @@
+
+http://cite.deegree.org/deegree-webservices-3.4-pre17/services/wmts?service=WMTS&request=GetCapabilities
+
+http://192.71.92.21/MapService/wmts.axd/Vmap0WMTS?Service=WMTS&request=GetCapabilities
