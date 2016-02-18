@@ -8,4 +8,4 @@ The selection and execution of tests is rather tortuous. A test run starts off i
 3. call-function "wmts:testMenus" (select tests)
 4. call-function "wmtsFunctions:invokeTestGroupsForBinding" (run selected tests)
 
-There is a [draft ATS](http://opengeospatial.github.io/ets-wmts10/ats.html) that offers some hints about what is covered.
+There is a [draft ATS](http://opengeospatial.github.io/ets-wmts10/ats.html) that offers some guidance regarding test coverage.
