@@ -1,6 +1,6 @@
 # WMTS 1.0 Conformance Test Suite
 
-The selection and execution of tests is rather tortuous. A test run starts off in `WMTS_ETS.xml` with the following steps:
+The selection and execution of tests is rather tortuous. A test run starts off in `WMTS_ETS.xml` and then executes the following steps:
 
 1. Fetch service metadata 
   - **Note**: XML Schema validation is _disabled_ by default. Schematron is not used at all to perform rule-based validation (to check constraints that are beyond an XML Schema grammar).
