@@ -3,7 +3,7 @@
 The **WMTS Simple** profile is described in [OGC 13-082r2](http://docs.opengeospatial.org/is/13-082r2/13-082r2.html). It requires support for a relatively small set of options specified in the base standard, [OGC 07-057r7](http://portal.opengeospatial.org/files/?artifact_id=35326). The requirements are summarized below.
 
 ## REQ-1: General conformance 
-Must satisfy all applicable constraints in WMTS 1.0 (OGC 07-057r7). That is, all mandatory constraints plus those that apply to the RESTful protocol binding (see REQ-3).
+Must satisfy all applicable constraints in WMTS 1.0 (OGC 07-057r7). That is, all mandatory constraints plus those that pertain to the RESTful messaging style (see REQ-3).
 
 ## REQ-2: Profile declaration 
 Advertise support for at least one of the following capabilities:
@@ -12,7 +12,7 @@ Advertise support for at least one of the following capabilities:
 * `http://www.opengis.net/spec/wmts-simple/1.0/conf/simple-profile/CRS84` (see REQ-5, REQ-7)
 
 ## REQ-3: Provide resource-oriented API 
-Implement the WMTS 1.0 RESTful binding (OGC 07-057r7, cl. 10). Specifically:
+Implement the WMTS 1.0 RESTful messaging style (OGC 07-057r7, cl. 10). Specifically:
 
 * Request ServiceMetadata (OGC 07-057r7, 10.1) 
 * Request Tile (OGC 07-057r7, 10.2)
