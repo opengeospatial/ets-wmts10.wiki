@@ -15,11 +15,11 @@ The selection and execution of tests is rather tortuous. A test run starts off i
 
 There is a [draft ATS](http://opengeospatial.github.io/ets-wmts10/ats.html) that offers some guidance regarding test coverage.
 
-There are several test groups defined for each binding.
+There are several test groups defined for each message encoding style.
 
  <table>
   <tr>
-    <th>Binding</th>
+    <th>Message encoding</th>
     <th>Test groups</th>
   </tr>
   <tr>
@@ -35,23 +35,7 @@ There are several test groups defined for each binding.
     </td>
   </tr>
   <tr>
-    <td>GET</td>
-    <td>
-    <ul>
-      <li>TBD</li>
-    </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>POST KVP</td>
-    <td>
-    <ul>
-      <li>TBD</li>
-    </ul>
-    </td>
-  </tr>
-  <tr>
-    <td>POST XML</td>
+    <td>KVP</td>
     <td>
     <ul>
       <li>TBD</li>
