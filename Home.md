@@ -34,5 +34,37 @@ There are several test groups defined for each binding.
       </ul>
     </td>
   </tr>
+  <tr>
+    <td>GET</td>
+    <td>
+    <ul>
+      <li>?</li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>POST KVP</td>
+    <td>
+    <ul>
+      <li>?</li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>POST XML</td>
+    <td>
+    <ul>
+      <li>?</li>
+    </ul>
+    </td>
+  </tr>
+  <tr>
+    <td>SOAP</td>
+    <td>
+    <ul>
+      <li>?</li>
+    </ul>
+    </td>
+  </tr>
 </table>
 
