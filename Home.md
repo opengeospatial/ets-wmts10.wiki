@@ -3,7 +3,7 @@
 The selection and execution of tests is rather tortuous. A test run starts off in `WMTS_ETS.xml` and then executes the following steps:
 
 1. Fetch service metadata 
-  - XML Schema validation is _disabled_ by default. Schematron is not used at all to perform rule-based validation (to check constraints that are beyond an XML Schema grammar).
+  - XML Schema validation is **disabled** by default. Schematron is not used at all to perform rule-based validation (to check constraints that are beyond an XML Schema grammar).
 2. call-function "wmtsBootstrap:bootstrap.restful" (check advertised capabilities)
 3. call-function "wmts:testMenus" (select tests)
 4. call-function "wmtsFunctions:invokeTestGroupsForBinding" (run test groups)
