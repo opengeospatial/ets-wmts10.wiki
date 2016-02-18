@@ -15,7 +15,7 @@ The selection and execution of tests is rather tortuous. A test run starts off i
 
 There is a [draft ATS](http://opengeospatial.github.io/ets-wmts10/ats.html) that offers some guidance regarding test coverage.
 
-There are several test groups defined for each message encoding style.
+There are several test groups defined for each message encoding style described in the WMTS specification.
 
  <table>
   <tr>
