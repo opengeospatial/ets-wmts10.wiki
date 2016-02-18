@@ -38,7 +38,7 @@ There are several test groups defined for each binding.
     <td>GET</td>
     <td>
     <ul>
-      <li>?</li>
+      <li>TBD</li>
     </ul>
     </td>
   </tr>
@@ -46,7 +46,7 @@ There are several test groups defined for each binding.
     <td>POST KVP</td>
     <td>
     <ul>
-      <li>?</li>
+      <li>TBD</li>
     </ul>
     </td>
   </tr>
@@ -54,7 +54,7 @@ There are several test groups defined for each binding.
     <td>POST XML</td>
     <td>
     <ul>
-      <li>?</li>
+      <li>TBD</li>
     </ul>
     </td>
   </tr>
@@ -62,7 +62,7 @@ There are several test groups defined for each binding.
     <td>SOAP</td>
     <td>
     <ul>
-      <li>?</li>
+      <li>TBD</li>
     </ul>
     </td>
   </tr>
