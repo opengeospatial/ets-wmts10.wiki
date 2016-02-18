@@ -12,7 +12,7 @@ There is a [draft ATS](http://opengeospatial.github.io/ets-wmts10/ats.html) that
 
 There are several test groups defined for each binding.
 
-<table border="1">
+ <table>
   <tr>
     <th>Binding</th>
     <th>Test groups</th>
@@ -20,7 +20,7 @@ There are several test groups defined for each binding.
   <tr>
     <td>REST</td>
     <td>
-      <ul>
+    <ul>
       <li>CommonOperations.Mandatory.RESTful</li>
       <li>GetCapabilities.Mandatory.RESTful</li>
       <li>GetTile.Mandatory.RESTful</li>
@@ -30,3 +30,4 @@ There are several test groups defined for each binding.
     </td>
   </tr>
 </table>
+
