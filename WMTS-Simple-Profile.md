@@ -25,10 +25,10 @@ At least one layer in WMTS services implementing this profile SHALL have at leas
 ## REQ-5: simpleProfileCRS84Tile template 
 At least one layer in WMTS services implementing this profile SHALL have at least one URL template of resourceType "simpleProfileCRS84Tile" for fetching tiles in image/png or image/jpeg format.
 
-## REQ-6: Support the scale set GoogleMapsCompatible
+## REQ-6: Support GoogleMapsCompatible scale set
 The identifier is `urn:ogc:def:wkss:OGC:1.0:GoogleMapsCompatible`. See OGC 07-057r7, E.4).
 
-## REQ-7: Support the scale set GoogleCRS84Quad
+## REQ-7: Support GoogleCRS84Quad scale set
 The identifier is `urn:ogc:def:wkss:OGC:1.0:GoogleCRS84Quad`. See OGC 07-057r7, E.3.
 
 ## REQ-8: Tiles outside the limits 
