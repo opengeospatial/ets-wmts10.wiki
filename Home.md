@@ -9,7 +9,7 @@ The selection and execution of tests is rather tortuous. A test run starts off i
 4. call-function "wmtsFunctions:invokeTestGroupsForBinding" (run test groups)
 5. call-function "wmtsFunctions:invokeSelectedTests" (in `wmtsFunctions.xml`)
 6. call-test _$testName_ 
-7. call-function _$functionName_ (in `wmtsFunctions.xml`; this file contains almost 30000 lines!)
+7. call-function _$functionName_ (in `wmtsFunctions.xml`; this file contains almost 30000 lines:exclamation:)
 
 **Note**: Tests are associated with test groups in `bootstrap.xml`.
 
