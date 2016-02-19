@@ -50,7 +50,18 @@ There are several test groups defined for each message encoding style described 
         <li>Server.RESTful.GetTile.Valid.Tile.Size</li>
         </ul>
       </li>
-      <li>GetTile.Implemented.RESTful</li>
+      <li>GetTile.Implemented.RESTful
+        <ul>
+        <li>Server.RESTful.GetTile.Optional</li>
+        <li>Server.RESTful.GetTile.Invalid.Tile.Row.TileMatrixSetLimits</li>
+        <li>Server.RESTful.GetTile.Invalid.Tile.Col.TileMatrixSetLimits</li>
+        <li>Server.RESTful.GetTile.Missing.Optional</li>
+        <li>Server.RESTful.GetTile.Invalid.SampleDimension.Value</li>
+        <li>Server.RESTful.GetTile.Default.SampleDimension</li>
+        <li>Server.RESTful.GetTile.Current.SampleDimension</li>
+        <li>Server.RESTful.GetTile.Valid.Tile.Transparency</li>
+        </ul>
+      </li>
       <li>GetFeatureInfo.Implemented.RESTful</li>
       </ul>
     </td>
