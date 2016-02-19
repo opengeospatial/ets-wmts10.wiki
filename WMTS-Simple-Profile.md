@@ -6,7 +6,7 @@ The **WMTS Simple** profile is described in [OGC 13-082r2](http://docs.opengeosp
 Must satisfy all applicable constraints in WMTS 1.0 (OGC 07-057r7). That is, all mandatory constraints plus those that pertain to the RESTful messaging style (see REQ-3).
 
 ## REQ-2: Profile declaration 
-Advertise support for at least one of the following capabilities (in ows:ServiceIdentification/ows:Profile):
+Advertise support for at least one of the following capabilities in service metadata (ows:ServiceIdentification/ows:Profile):
 
 * `http://www.opengis.net/spec/wmts-simple/1.0/conf/simple-profile` (see REQ-4, REQ-6) 
 * `http://www.opengis.net/spec/wmts-simple/1.0/conf/simple-profile/CRS84` (see REQ-5, REQ-7)
