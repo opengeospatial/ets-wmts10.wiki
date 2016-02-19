@@ -19,10 +19,10 @@ Implement the WMTS 1.0 RESTful messaging style (OGC 07-057r7, cl. 10). Specifica
     * Supported file formats: image/png, image/jpeg (as recommended in OGC 07-057r7, 11.3)
     * Supported scale sets: see REQ-6, REQ-7
 
-## REQ-4: simpleProfileTile template 
+## REQ-4: simpleProfileTile URL template
 At least one layer in WMTS services implementing this profile SHALL have at least one URL template of the resourceType "simpleProfileTile" for fetching tiles in image/png or image/jpeg format.
 
-## REQ-5: simpleProfileCRS84Tile template 
+## REQ-5: simpleProfileCRS84Tile URL template
 At least one layer in WMTS services implementing this profile SHALL have at least one URL template of resourceType "simpleProfileCRS84Tile" for fetching tiles in image/png or image/jpeg format.
 
 ## REQ-6: Support GoogleMapsCompatible scale set
